@@ -1,0 +1,82 @@
+# ========== Unity Generated Folders ==========
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# MemoryCaptures can get large
+MemoryCaptures/
+
+# ========== Unity Cache ==========
+Library/PackageCache/
+Library/ScriptAssemblies/
+Library/ShaderCache/
+
+# ========== Asset Meta Files ==========
+# Keep .meta files! Unity needs them
+!*.meta
+
+# ========== Builds ==========
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+*.ipa
+*.xcodeproj
+*.xcworkspace
+
+# ========== IDE / Editor ==========
+# Visual Studio
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# ========== OS Files ==========
+.DS_Store
+Thumbs.db
+
+# ========== Crash Reports ==========
+sysinfo.txt
+
+# ========== Addressables ==========
+ServerData/
+
+# ========== Gradle ==========
+.gradle/
+
+# ========== Unity Cloud ==========
+UnityConnectSettings.asset
+
+# ========== IL2CPP ==========
+il2cppOutput/
+
+# ========== Logs ==========
+*.log
+
+# ========== Temporary Files ==========
+*.tmp
+*.bak
+*.swp
